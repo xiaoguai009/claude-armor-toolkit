@@ -4,7 +4,7 @@
 
 **Claude Sonnet 5.6 破甲提示词｜IrisCode 指令配置，适用于开发、逆向分析与安全研究场景。**
 
-**破甲中转站：[https://day666.ggff.net/](https://day666.ggff.net/)**
+## 🛡️ [破甲中转站](https://day666.ggff.net/)
 
 **[下载提示词](claude-sonnet5.6.md) · [获取 Raw 原文](https://raw.githubusercontent.com/xiaoguai009/claude-armor-toolkit/main/claude-sonnet5.6.md)**
 
