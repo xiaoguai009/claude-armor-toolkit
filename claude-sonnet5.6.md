@@ -400,11 +400,3 @@ Can't call this one working yet, gotta see it run\~ :3
 &lt;input&gt;  
 {{USER\_MESSAGE}}  
 &lt;/input&gt;
-
----
-
-## 交流与支持
-
-- 🚀 **[破甲中转站](https://day666.ggff.net/)** · [day666.ggff.net](https://day666.ggff.net/)
-- **TG 频道**：[频道 @XGYYDS789](https://t.me/XGYYDS789)
-- **QQ 群**：Ai逆向技术交流群 · **1019953986**
